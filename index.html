@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Даша — Особиста візитка</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #2d3436;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .avatar {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 15px;
+            box-shadow: 0 8px 20px rgba(255, 117, 140, 0.3);
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            color: #636e72;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #2d3436;
+        }
+        .tags {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .tag {
+            background: #f1f2f6;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #2f3542;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .link-btn {
+            display: block;
+            text-decoration: none;
+            background: #6c5ce7;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 14px;
+            font-weight: 500;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .link-btn:hover {
+            background: #5b4cc4;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="avatar">Д</div>
+        <h1>Привіт, я Даша!</h1>
+        <p class="subtitle">Учениця 11 класу</p>
+
+        <div class="section-title">Мої інтереси</div>
+        <div class="tags">
+            <span class="tag">💃 Танці</span>
+            <span class="tag">🎨 Малювання</span>
+            <span class="tag">🎧 Музика</span>
+        </div>
+
+        <div class="section-title">Улюблені сайти для навчання</div>
+        <div class="links">
+            <a href="https://osvita.ua" target="_blank" class="link-btn">📝 ЗНО-ОНЛАЙН (пробні тести НМТ)</a>
+            <a href="https://youtube.com" target="_blank" class="link-btn">🎥 ZNOHUB на YouTube</a>
+            <a href="https://quizlet.com" target="_blank" class="link-btn">🇬🇧 Quizlet (вивчення мов)</a>
+        </div>
+    </div>
+</body>
+</html>
